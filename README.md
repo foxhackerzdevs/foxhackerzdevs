@@ -80,6 +80,7 @@ Hardware-rooted PCIe SPDM 1.2/1.3 measurement quote and responder certificate ve
 * Generates synthetic mock attestation evidence for reproducible local testing and CI/CD
 
 **Repository:** https://github.com/foxhackerzdevs/spdm-attest  
+**crates.io:** https://crates.io/crates/spdm-attest  
 **Releases:** https://github.com/foxhackerzdevs/spdm-attest/releases
 
 ---
