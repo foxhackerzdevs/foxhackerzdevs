@@ -65,6 +65,8 @@ Zero-copy eBPF/XDP pod egress guard & RoCEv2 (UDP/4791) anomaly monitor for sove
 * Kubernetes DaemonSet manifest for bare-metal & confidential GPU worker nodes
 
 **Repository:** https://github.com/foxhackerzdevs/enclave-xdp  
+**pkg.go.dev:** https://pkg.go.dev/github.com/foxhackerzdevs/enclave-xdp  
+**Container Registry:** https://github.com/foxhackerzdevs/enclave-xdp/pkgs/container/enclave-xdp  
 **Releases:** https://github.com/foxhackerzdevs/enclave-xdp/releases
 
 ---
