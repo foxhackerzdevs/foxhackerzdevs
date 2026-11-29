@@ -87,6 +87,18 @@ Hardware-rooted PCIe SPDM 1.2/1.3 measurement quote and responder certificate ve
 
 ---
 
+### ☸️ sovereign-ai-guard
+
+Unified Kubernetes Helm v3 deployment stack composing `spdm-attest` (Layer 1/2), `enclave-xdp` (Layer 3), and `stverify` (Layer 4) for confidential GPU clusters.
+
+* Sequential `initContainer` boot gates: hardware SPDM quote verification followed by parallel Ed25519 `.safetensors` verification
+* Host-network `enclave-xdp` DaemonSet with Prometheus `:9090/metrics` scrape annotations
+* Automated CI validating Helm charts (`helm lint --strict`, `kubeconform`) and end-to-end gate smoke tests
+
+**Repository:** https://github.com/foxhackerzdevs/sovereign-ai-guard
+
+---
+
 ### 🔐 FoxPipe
 
 Secure end-to-end encrypted Unix pipe communication.
