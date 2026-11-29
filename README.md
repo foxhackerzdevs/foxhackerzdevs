@@ -95,7 +95,9 @@ Unified Kubernetes Helm v3 deployment stack composing `spdm-attest` (Layer 1/2),
 * Host-network `enclave-xdp` DaemonSet with Prometheus `:9090/metrics` scrape annotations
 * Automated CI validating Helm charts (`helm lint --strict`, `kubeconform`) and end-to-end gate smoke tests
 
-**Repository:** https://github.com/foxhackerzdevs/sovereign-ai-guard
+**Repository:** https://github.com/foxhackerzdevs/sovereign-ai-guard  
+**OCI Helm Chart:** https://github.com/foxhackerzdevs/sovereign-ai-guard/pkgs/container/sovereign-ai-guard  
+**Releases:** https://github.com/foxhackerzdevs/sovereign-ai-guard/releases
 
 ---
 
